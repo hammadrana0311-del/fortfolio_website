@@ -1,0 +1,158 @@
+
+/* RESET */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* BODY */
+body{
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to right,#021B35,#012B55);
+    color: white;
+    line-height: 1.6;
+}
+
+/* HEADER */
+header{
+    background: rgba(0,0,0,0.3);
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 0 10px rgba(0,0,0,0.5);
+}
+
+header h1{
+    font-size: 38px;
+    color: #00c3ff;
+    margin-bottom: 10px;
+}
+
+/* NAVIGATION */
+nav{
+    margin-top: 10px;
+}
+
+nav a{
+    color: white;
+    text-decoration: none;
+    margin: 0 10px;
+    font-size: 18px;
+    transition: 0.3s;
+}
+
+nav a:hover{
+    color: #00c3ff;
+}
+
+/* MAIN */
+main{
+    width: 85%;
+    max-width: 1100px;
+    margin: 40px auto;
+}
+
+/* SECTION */
+section{
+    background: rgba(255,255,255,0.08);
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.4);
+}
+
+section h2{
+    text-align: center;
+    font-size: 34px;
+    color: #00c3ff;
+    margin-bottom: 30px;
+}
+
+/* PROJECT CARD */
+.project{
+    background: rgba(255,255,255,0.07);
+    padding: 25px;
+    border-radius: 12px;
+    margin-bottom: 25px;
+    transition: 0.3s;
+    border-left: 5px solid #00c3ff;
+}
+
+.project:hover{
+    transform: translateY(-5px);
+    box-shadow: 0 0 15px rgba(0,195,255,0.5);
+}
+
+.project h3{
+    font-size: 26px;
+    margin-bottom: 12px;
+    color: #00c3ff;
+}
+
+.project p{
+    font-size: 17px;
+    margin-bottom: 18px;
+}
+
+/* BUTTON */
+.project a{
+    display: inline-block;
+    background: #00c3ff;
+    color: black;
+    text-decoration: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.project a:hover{
+    background: white;
+    transform: scale(1.05);
+}
+
+/* FOOTER */
+footer{
+    background: rgba(0,0,0,0.3);
+    text-align: center;
+    padding: 15px;
+    margin-top: 40px;
+}
+
+footer p{
+    font-size: 16px;
+}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+
+    header h1{
+        font-size: 30px;
+    }
+
+    nav a{
+        display: inline-block;
+        margin: 8px;
+        font-size: 16px;
+    }
+
+    section{
+        padding: 20px;
+    }
+
+    section h2{
+        font-size: 28px;
+    }
+
+    .project h3{
+        font-size: 22px;
+    }
+
+    .project p{
+        font-size: 16px;
+    }
+
+    .project a{
+        width: 100%;
+        text-align: center;
+    }
+}

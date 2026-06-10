@@ -1,0 +1,171 @@
+/* RESET */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* BODY */
+body{
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to right,#021B35,#012B55);
+    color: white;
+    line-height: 1.6;
+}
+
+/* HEADER */
+header{
+    background: rgba(0,0,0,0.3);
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 0 10px rgba(0,0,0,0.5);
+}
+
+header h1{
+    font-size: 40px;
+    margin-bottom: 10px;
+    color: #00c3ff;
+}
+
+/* NAVBAR */
+nav{
+    margin-top: 10px;
+}
+
+nav a{
+    color: white;
+    text-decoration: none;
+    margin: 0 10px;
+    font-size: 18px;
+    transition: 0.3s;
+}
+
+nav a:hover{
+    color: #00c3ff;
+}
+
+/* MAIN */
+main{
+    width: 85%;
+    max-width: 1000px;
+    margin: 40px auto;
+}
+
+/* INTRO SECTION */
+section{
+    background: rgba(255,255,255,0.08);
+    padding: 30px;
+    margin-bottom: 30px;
+    border-radius: 15px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.4);
+}
+
+section h2{
+    font-size: 32px;
+    margin-bottom: 15px;
+    color: #00c3ff;
+}
+
+section p{
+    margin-bottom: 15px;
+    font-size: 18px;
+}
+
+/* BUTTON LINK */
+section p a{
+    display: inline-block;
+    background: #00c3ff;
+    color: black;
+    padding: 10px 20px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+section p a:hover{
+    background: white;
+    transform: scale(1.05);
+}
+
+/* PROJECT CARDS */
+article{
+    background: rgba(255,255,255,0.07);
+    padding: 20px;
+    border-radius: 12px;
+    margin-top: 20px;
+    transition: 0.3s;
+}
+
+article:hover{
+    transform: translateY(-5px);
+    box-shadow: 0 0 15px rgba(0,195,255,0.5);
+}
+
+article h3{
+    color: #00c3ff;
+    margin-bottom: 10px;
+    font-size: 24px;
+}
+
+article p{
+    font-size: 17px;
+}
+
+article a{
+    color: #00c3ff;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+article a:hover{
+    text-decoration: underline;
+}
+
+/* FOOTER */
+footer{
+    background: rgba(0,0,0,0.3);
+    text-align: center;
+    padding: 15px;
+    margin-top: 40px;
+}
+
+footer p{
+    font-size: 16px;
+}
+
+footer a{
+    color: #00c3ff;
+    text-decoration: none;
+}
+
+footer a:hover{
+    text-decoration: underline;
+}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+
+    header h1{
+        font-size: 30px;
+    }
+
+    nav a{
+        display: inline-block;
+        margin: 8px;
+        font-size: 16px;
+    }
+
+    section h2{
+        font-size: 26px;
+    }
+
+    article h3{
+        font-size: 20px;
+    }
+
+    section p,
+    article p{
+        font-size: 16px;
+    }
+}

@@ -1,0 +1,159 @@
+/* RESET */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* BODY */
+body{
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to right,#021B35,#012B55);
+    color: white;
+    line-height: 1.6;
+}
+
+/* HEADER */
+header{
+    background: rgba(0,0,0,0.3);
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 0 10px rgba(0,0,0,0.5);
+}
+
+header h1{
+    font-size: 38px;
+    color: #00c3ff;
+    margin-bottom: 10px;
+}
+
+/* NAVIGATION */
+nav{
+    margin-top: 10px;
+}
+
+nav a{
+    color: white;
+    text-decoration: none;
+    margin: 0 10px;
+    font-size: 18px;
+    transition: 0.3s;
+}
+
+nav a:hover{
+    color: #00c3ff;
+}
+
+/* MAIN */
+main{
+    width: 85%;
+    max-width: 900px;
+    margin: 40px auto;
+}
+
+/* RESUME SECTION */
+section{
+    background: rgba(255,255,255,0.08);
+    padding: 35px;
+    border-radius: 15px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.4);
+}
+
+/* HEADINGS */
+section h2{
+    text-align: center;
+    font-size: 36px;
+    color: #00c3ff;
+    margin-bottom: 30px;
+}
+
+section h3{
+    font-size: 26px;
+    color: #00c3ff;
+    margin-top: 25px;
+    margin-bottom: 15px;
+    border-left: 5px solid #00c3ff;
+    padding-left: 10px;
+}
+
+/* TEXT */
+section p{
+    font-size: 18px;
+    margin-bottom: 15px;
+}
+
+/* LIST */
+ul{
+    margin-left: 25px;
+    margin-bottom: 20px;
+}
+
+ul li{
+    margin-bottom: 10px;
+    font-size: 17px;
+}
+
+/* DOWNLOAD BUTTON */
+section a{
+    display: inline-block;
+    background: #00c3ff;
+    color: black;
+    text-decoration: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+section a:hover{
+    background: white;
+    transform: scale(1.05);
+}
+
+/* FOOTER */
+footer{
+    background: rgba(0,0,0,0.3);
+    text-align: center;
+    padding: 15px;
+    margin-top: 40px;
+}
+
+footer p{
+    font-size: 16px;
+}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+
+    header h1{
+        font-size: 30px;
+    }
+
+    nav a{
+        display: inline-block;
+        margin: 8px;
+        font-size: 16px;
+    }
+
+    section{
+        padding: 20px;
+    }
+
+    section h2{
+        font-size: 30px;
+    }
+
+    section h3{
+        font-size: 22px;
+    }
+
+    section p,
+    ul li{
+        font-size: 16px;
+    }
+
+    section a{
+        width: 100%;
+        text-align: center;
+    }
+}
